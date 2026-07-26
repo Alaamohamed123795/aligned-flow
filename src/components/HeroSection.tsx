@@ -299,7 +299,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 </div>
 
                 {/* Stats badges */}
-                <div className="grid grid-cols-2 gap-3 w-full max-w-xl">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 w-full max-w-xl">
                   {/* Card 1 */}
                   <div
                     onMouseEnter={() => setHoveredBadge(1)}

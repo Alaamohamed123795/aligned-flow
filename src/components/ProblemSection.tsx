@@ -155,7 +155,7 @@ export const ProblemSection: React.FC = () => {
           </div>
 
           {/* Right Column */}
-          <div ref={rightColRef} className="relative h-[520px] lg:h-[580px] flex items-center justify-center">
+          <div ref={rightColRef} className="relative h-auto min-h-[340px] md:min-h-[420px] lg:h-[580px] flex items-center justify-center">
             <div className="absolute inset-x-10 top-8 h-[420px] rounded-[3rem] bg-white/5 blur-3xl opacity-30" />
             <div className="relative w-full max-w-md rounded-[2.5rem] border border-white/10 bg-[#082c38]/95 p-8 shadow-[0_40px_110px_-80px_rgba(0,0,0,0.55)] backdrop-blur-xl">
               <div className="absolute -left-6 top-10 rounded-[1.75rem] border border-[#FF7F50]/30 bg-[#06191f]/95 px-4 py-3 text-sm text-white/80 shadow-xl">

@@ -272,6 +272,16 @@
 }
 
 @media (max-width: 768px) {
+  .hero-split-container {
+    min-height: auto;
+    padding-top: 2rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .hero-image-overlay {
+    display: none;
+  }
+
   .hero-split-half img {
     width: 94vw;
     max-height: 72vh;

@@ -288,20 +288,20 @@ export function ServicesView({ onOpenConsultation }: ServicesViewProps) {
           </div>
 
           <div className="overflow-x-auto rounded-2xl shadow-lg border border-gray-200 reveal-up">
-            <table className="w-full text-left border-collapse bg-white min-w-[800px]">
+            <table className="w-full min-w-full text-left border-collapse bg-white table-auto">
               <thead>
                 <tr>
-                  <th className="py-6 px-8 bg-gray-50 border-b border-gray-200 text-gray-900 font-bold text-lg w-1/4">Touchpoint</th>
-                  <th className="py-6 px-8 bg-gray-50 border-b border-gray-200 text-gray-500 font-semibold w-3/8 text-center bg-gray-100/50">The Old Way</th>
-                  <th className="py-6 px-8 bg-[#074f5c] border-b border-[#074f5c] text-white font-bold w-3/8 text-center rounded-tr-2xl">The Aligned Flow Way</th>
+                  <th className="py-6 px-4 sm:px-6 bg-gray-50 border-b border-gray-200 text-gray-900 font-bold text-lg w-1/4">Touchpoint</th>
+                  <th className="py-6 px-4 sm:px-6 bg-gray-50 border-b border-gray-200 text-gray-500 font-semibold w-3/8 text-center bg-gray-100/50">The Old Way</th>
+                  <th className="py-6 px-4 sm:px-6 bg-[#074f5c] border-b border-[#074f5c] text-white font-bold w-3/8 text-center rounded-tr-2xl">The Aligned Flow Way</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-100">
                 {APPLICATION_CHANNELS.map((item, index) => (
                   <tr key={index} className="hover:bg-gray-50/50 transition-colors">
-                    <td className="py-5 px-8 font-semibold text-gray-900 border-r border-gray-100">{item.channel}</td>
-                    <td className="py-5 px-8 text-gray-500 border-r border-gray-100 text-center">{item.oldWay}</td>
-                    <td className="py-5 px-8 text-[#074f5c] font-medium bg-teal-50/30 text-center">{item.newWay}</td>
+                    <td className="py-5 px-4 sm:px-6 font-semibold text-gray-900 border-r border-gray-100 break-words">{item.channel}</td>
+                    <td className="py-5 px-4 sm:px-6 text-gray-500 border-r border-gray-100 text-center break-words">{item.oldWay}</td>
+                    <td className="py-5 px-4 sm:px-6 text-[#074f5c] font-medium bg-teal-50/30 text-center break-words">{item.newWay}</td>
                   </tr>
                 ))}
               </tbody>
